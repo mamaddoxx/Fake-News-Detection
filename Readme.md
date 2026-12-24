@@ -59,3 +59,7 @@ numpy
 scikit-learn
 matplotlib
 tensorflow >= 2.10   # for deep models
+
+```
+
+Run `jupyter notebook "Fake News Detection.ipynb"` from the repository root and execute cells in order. TensorFlow is optional for the classical baselines; install it to run the deep models. Outputs are written to `outputs/`.
